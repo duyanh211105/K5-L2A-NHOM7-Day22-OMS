@@ -55,7 +55,9 @@
 ## Phân công và lệnh chạy lại
 
 - **Danh sách thành viên và phân công**: [TEAM.md](../../TEAM.md) và [TASK_ASSIGNMENT.md](../../TASK_ASSIGNMENT.md).
-- **Công cụ hỗ trợ (Bonus trong `src/`)**: Nhóm xây dựng công cụ [src/merge_and_review.py](../../src/merge_and_review.py) kèm bộ unit test [tests/test_merge_and_review.py](../../tests/test_merge_and_review.py) để gộp các file CVAT 1.1 XML gán cục bộ theo manifest và tự động so sánh IoU/thuộc tính OMS & keypoint Pose giữa 2 lượt gán độc lập (xem hướng dẫn tại [src/README.md](../../src/README.md)).
+- **Công cụ hỗ trợ (Bonus trong `src/`)**: Nhóm xây dựng hai công cụ có unit test đầy đủ (xem hướng dẫn tại [src/README.md](../../src/README.md)):
+  - [src/sam_assist.py](../../src/sam_assist.py) + [tests/test_sam_assist.py](../../tests/test_sam_assist.py): nâng sáng ảnh cabin tối bằng Gamma + LAB-CLAHE và hậu kiểm độ khít bounding box OMS bằng `facebook/sam-vit-huge`.
+  - [src/merge_and_review.py](../../src/merge_and_review.py) + [tests/test_merge_and_review.py](../../tests/test_merge_and_review.py): gộp các file CVAT 1.1 XML gán cục bộ theo manifest và tự động đối chiếu IoU/thuộc tính OMS & keypoint Pose giữa 2 lượt gán độc lập.
 
 ### Lệnh chạy lại toàn bộ quy trình kiểm tra
 
